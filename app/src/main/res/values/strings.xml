@@ -1,0 +1,179 @@
+<resources>
+    <string name="app_name">ZORVEX Network</string>
+    <string name="brand_title">ZORVEX NETWORK</string>
+    <string name="brand_tagline">CONNECT. TEST. ANALYZE.</string>
+    <string name="brand_developer">ZORVEX</string>
+    <string name="brand_website">https://zorvex.free.nf</string>
+    <string name="version_label">Version %1$s</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_test">Speed Test</string>
+    <string name="nav_history">History</string>
+    <string name="nav_network">Network</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Status & Types -->
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Offline</string>
+    <string name="status_no_internet">No Internet</string>
+    <string name="status_unvalidated">Limited Access</string>
+    <string name="type_wifi">Wi-Fi</string>
+    <string name="type_mobile">Mobile Data</string>
+    <string name="type_ethernet">Ethernet</string>
+    <string name="type_vpn">VPN</string>
+    <string name="type_none">Disconnected</string>
+    <string name="type_other">Network</string>
+
+    <!-- Home Dashboard -->
+    <string name="btn_start_test">START TEST</string>
+    <string name="btn_run_again">RUN AGAIN</string>
+    <string name="btn_cancel_test">CANCEL TEST</string>
+    <string name="btn_view_details">View Full Diagnostics</string>
+    <string name="btn_view_results">View Detailed Results</string>
+    <string name="label_ping">PING</string>
+    <string name="label_jitter">JITTER</string>
+    <string name="label_download">DOWNLOAD</string>
+    <string name="label_upload">UPLOAD</string>
+    <string name="unit_mbps">Mbps</string>
+    <string name="unit_mbs">MB/s</string>
+    <string name="unit_ms">ms</string>
+    <string name="dash_value">--</string>
+    <string name="home_ready_subtitle">Tap below to run a live throughput test</string>
+    <string name="home_last_test">Last tested %1$s</string>
+    <string name="home_network_overview">NETWORK DETAILS</string>
+    <string name="home_server_label">Test Endpoint</string>
+    <string name="home_ip_label">Local IP</string>
+    <string name="home_dns_label">DNS Server</string>
+    <string name="home_link_label">Link Speed</string>
+
+    <!-- Speed Test Phases -->
+    <string name="phase_idle">READY</string>
+    <string name="phase_connectivity">Checking Connectivity</string>
+    <string name="phase_validating">Validating Endpoints</string>
+    <string name="phase_ping">Measuring Latency</string>
+    <string name="phase_jitter">Calculating Jitter</string>
+    <string name="phase_download">Testing Download</string>
+    <string name="phase_upload">Testing Upload</string>
+    <string name="phase_saving">Saving Result</string>
+    <string name="phase_complete">Test Complete</string>
+    <string name="phase_cancelled">Test Cancelled</string>
+    <string name="phase_error">Test Failed</string>
+    <string name="label_live_throughput">LIVE THROUGHPUT</string>
+    <string name="label_dl_progress">Download Progress</string>
+    <string name="label_ul_progress">Upload Progress</string>
+
+    <!-- Errors -->
+    <string name="err_no_connection">No active internet connection detected. Check Wi-Fi or mobile data and try again.</string>
+    <string name="err_endpoint_download">Download endpoint is unavailable or returned an unexpected response.</string>
+    <string name="err_endpoint_upload">Upload endpoint is unavailable or does not accept HTTP POST requests.</string>
+    <string name="err_invalid_url">Please enter valid HTTPS/HTTP endpoint URLs in Settings.</string>
+    <string name="err_test_failed">Measurement failed: %1$s</string>
+
+    <!-- Results Activity -->
+    <string name="results_title">Test Results</string>
+    <string name="results_share">Share Result</string>
+    <string name="results_quality_heading">Connection Assessment</string>
+    <string name="results_meta_heading">Test Telemetry</string>
+    <string name="results_server">Endpoint</string>
+    <string name="results_network">Network Type</string>
+    <string name="results_dl_data">Downloaded Data</string>
+    <string name="results_ul_data">Uploaded Data</string>
+    <string name="results_duration">Total Duration</string>
+    <string name="results_timestamp">Timestamp</string>
+    <string name="quality_ultra">Ultra Fast</string>
+    <string name="quality_excellent">Excellent</string>
+    <string name="quality_good">Good</string>
+    <string name="quality_fair">Fair</string>
+    <string name="quality_slow">Slow</string>
+
+    <!-- History -->
+    <string name="history_title">Test History</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_clear_title">Clear All History?</string>
+    <string name="history_clear_message">This will permanently remove all saved speed test records from your device.</string>
+    <string name="history_clear_confirm">Clear All</string>
+    <string name="history_cancel">Cancel</string>
+    <string name="history_empty_title">No Speed Tests Yet</string>
+    <string name="history_empty_subtitle">Run your first real network benchmark to track download, upload, ping, and jitter over time.</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_wifi">Wi-Fi</string>
+    <string name="history_filter_mobile">Mobile</string>
+    <string name="history_avg_dl">AVG DOWN</string>
+    <string name="history_avg_ul">AVG UP</string>
+    <string name="history_best_ping">BEST PING</string>
+    <string name="history_deleted">Record removed</string>
+    <string name="history_cleared">History cleared</string>
+
+    <!-- Network Information -->
+    <string name="network_title">Network Info</string>
+    <string name="network_refresh">Refresh</string>
+    <string name="network_signal_label">Signal Strength</string>
+    <string name="network_section_general">CONNECTION</string>
+    <string name="network_section_ip">IP &amp; ROUTING</string>
+    <string name="network_section_wifi">WI-FI DIAGNOSTICS</string>
+    <string name="network_section_bandwidth">ESTIMATED CAPACITY</string>
+    <string name="network_status">Status</string>
+    <string name="network_transport">Transport</string>
+    <string name="network_validated">Internet Validated</string>
+    <string name="network_metered">Metered Network</string>
+    <string name="network_interface">Interface</string>
+    <string name="network_ipv4">Local IPv4</string>
+    <string name="network_ipv6">Local IPv6</string>
+    <string name="network_dns">DNS Servers</string>
+    <string name="network_gateway">Gateway</string>
+    <string name="network_wifi_freq">Frequency</string>
+    <string name="network_wifi_band">Band</string>
+    <string name="network_wifi_link">Link Speed</string>
+    <string name="network_wifi_rssi">Signal (RSSI)</string>
+    <string name="network_down_cap">Downstream Est.</string>
+    <string name="network_up_cap">Upstream Est.</string>
+    <string name="network_unavailable">Unavailable</string>
+    <string name="network_wifi_only">Connect to Wi-Fi for radio metrics</string>
+    <string name="network_privacy_note">ZORVEX Network reads only standard connectivity metadata and does not request location permissions or collect personal identifiers.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_endpoint">TEST ENDPOINT</string>
+    <string name="settings_section_display">UNITS &amp; BEHAVIOR</string>
+    <string name="settings_section_app">APPLICATION</string>
+    <string name="settings_endpoint_profile">Endpoint Profile</string>
+    <string name="settings_custom_dl">Download URL (HTTP GET)</string>
+    <string name="settings_custom_ul">Upload URL (HTTP POST)</string>
+    <string name="settings_custom_ping">Latency URL (HTTP HEAD/GET)</string>
+    <string name="settings_save_endpoints">Save Custom Endpoints</string>
+    <string name="settings_endpoints_saved">Custom endpoints saved</string>
+    <string name="settings_payload_label">Download Test Size</string>
+    <string name="settings_unit_label">Display Speed Unit</string>
+    <string name="settings_autosave_label">Auto-Save Results</string>
+    <string name="settings_autosave_desc">Store completed tests in local Room history</string>
+    <string name="settings_about_title">About ZORVEX</string>
+    <string name="settings_about_desc">Developer info, methodology &amp; website</string>
+    <string name="settings_privacy_title">Permissions &amp; Privacy</string>
+    <string name="settings_privacy_desc">Minimal network access only. No tracking.</string>
+
+    <!-- About -->
+    <string name="about_title">About ZORVEX</string>
+    <string name="about_description">ZORVEX Network is a native Android speed test and network diagnostics suite built for accurate, transparent real-world measurements using monotonic clocks and streaming HTTP transfers.</string>
+    <string name="about_developer_label">Developer</string>
+    <string name="about_website_label">Official Website</string>
+    <string name="about_package_label">Package ID</string>
+    <string name="about_methodology_title">Measurement Methodology</string>
+    <string name="about_methodology_body">Latency and jitter are sampled across repeated HTTPS round trips using monotonic System.nanoTime() clocks. Download throughput streams live bytes via HTTP GET, and upload throughput transmits generated byte buffers via HTTP POST, validated independently.\n\nMbps = (Transferred Bytes × 8) ÷ (Elapsed Seconds × 1,000,000)</string>
+    <string name="about_permissions_title">Minimal Permissions</string>
+    <string name="about_permissions_body">• INTERNET — Required to perform real HTTP speed tests.\n• ACCESS_NETWORK_STATE — Detects connectivity and transport.\n• ACCESS_WIFI_STATE — Reads Wi-Fi link speed, frequency, and signal strength where permitted.\n\nNo location, camera, contacts, or storage permissions are requested.</string>
+    <string name="about_visit_website">Visit zorvex.free.nf</string>
+    <string name="about_open_error">No browser available to open the link.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_logo">ZORVEX Network emblem</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_refresh">Refresh network details</string>
+    <string name="cd_clear_history">Clear test history</string>
+    <string name="cd_delete_item">Delete test result</string>
+    <string name="cd_share">Share speed test result</string>
+    <string name="cd_empty_history">No test records radar illustration</string>
+    <string name="cd_speed_gauge">Speed test circular gauge</string>
+    <string name="cd_throughput_graph">Live throughput sparkline graph</string>
+    <string name="cd_signal_meter">Signal strength indicator</string>
+</resources>

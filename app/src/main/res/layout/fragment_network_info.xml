@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/swipe_network"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/zv_bg_primary">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="24dp">
+
+            <!-- Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/space_grotesk"
+                    android:text="@string/network_title"
+                    android:textColor="@color/zv_text_primary"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <ImageButton
+                    android:id="@+id/btn_refresh_network"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/cd_refresh"
+                    android:src="@drawable/ic_refresh"
+                    app:tint="@color/zv_electric_blue" />
+            </LinearLayout>
+
+            <!-- Hero Signal Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_card_gradient"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="18dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tv_net_hero_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/space_grotesk"
+                        android:text="@string/status_connected"
+                        android:textColor="@color/zv_status_online"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tv_net_hero_transport"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/jetbrains_mono"
+                        android:text="@string/type_wifi"
+                        android:textColor="@color/zv_text_secondary"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical">
+
+                    <com.zorvex.network.view.SignalMeterView
+                        android:id="@+id/signal_meter"
+                        android:layout_width="54dp"
+                        android:layout_height="38dp" />
+
+                    <TextView
+                        android:id="@+id/tv_net_signal_pct"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="@font/jetbrains_mono"
+                        android:text="@string/dash_value"
+                        android:textColor="@color/zv_text_muted"
+                        android:textSize="10sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- General Connection Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_card_rounded"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:letterSpacing="0.1" android:text="@string/network_section_general" android:textColor="@color/zv_electric_blue" android:textSize="11sp" android:textStyle="bold" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_status" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_net_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="12sp" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="9dp" android:background="@color/zv_surface_stroke" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_transport" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_net_transport" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="12sp" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="9dp" android:background="@color/zv_surface_stroke" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_validated" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_net_validated" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="12sp" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="9dp" android:background="@color/zv_surface_stroke" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_metered" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_net_metered" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="12sp" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="9dp" android:background="@color/zv_surface_stroke" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_interface" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_net_interface" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- IP & Routing Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_rounded"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:letterSpacing="0.1" android:text="@string/network_section_ip" android:textColor="@color/zv_electric_blue" android:textSize="11sp" android:textStyle="bold" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_ipv4" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_net_ipv4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_cyan_accent" android:textSize="12sp" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="9dp" android:background="@color/zv_surface_stroke" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/network_ipv6" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_net_ipv6" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:ellipsize="end" android:fontFamily="@font/jetbrains_mono" android:gravity="end" android:maxLines="1" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="11sp" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="9dp" android:background="@color/zv_surface_stroke" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/network_dns" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_net_dns" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:ellipsize="end" android:fontFamily="@font/jetbrains_mono" android:gravity="end" android:maxLines="2" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="12sp" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="9dp" android:background="@color/zv_surface_stroke" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_gateway" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_net_gateway" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Wi-Fi Diagnostics Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_rounded"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:letterSpacing="0.1" android:text="@string/network_section_wifi" android:textColor="@color/zv_neon_purple" android:textSize="11sp" android:textStyle="bold" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_wifi_freq" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_wifi_freq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="12sp" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="9dp" android:background="@color/zv_surface_stroke" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_wifi_band" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_wifi_band" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="12sp" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="9dp" android:background="@color/zv_surface_stroke" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_wifi_link" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_wifi_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="12sp" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="9dp" android:background="@color/zv_surface_stroke" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_wifi_rssi" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_wifi_rssi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_text_primary" android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Estimated Bandwidth Capacity -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_rounded"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:letterSpacing="0.1" android:text="@string/network_section_bandwidth" android:textColor="@color/zv_electric_blue" android:textSize="11sp" android:textStyle="bold" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_down_cap" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_cap_down" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_electric_blue" android:textSize="12sp" />
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginVertical="9dp" android:background="@color/zv_surface_stroke" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/network_up_cap" android:textColor="@color/zv_text_secondary" android:textSize="13sp" />
+                    <TextView android:id="@+id/tv_cap_up" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/jetbrains_mono" android:text="@string/dash_value" android:textColor="@color/zv_neon_purple" android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:lineSpacingExtra="3dp"
+                android:text="@string/network_privacy_note"
+                android:textColor="@color/zv_text_muted"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

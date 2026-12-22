@@ -1,0 +1,6 @@
+{
+  "name": "ZORVEX Network",
+  "description": "Precision Android internet speed test, latency/jitter analyzer, network diagnostics, and local test history powered by ZORVEX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

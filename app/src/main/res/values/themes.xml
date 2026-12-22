@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ZorvexNetwork" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/zv_electric_blue</item>
+        <item name="colorOnPrimary">@color/zv_text_on_accent</item>
+        <item name="colorPrimaryContainer">@color/zv_electric_blue_glow</item>
+        <item name="colorOnPrimaryContainer">@color/zv_electric_blue</item>
+        <item name="colorSecondary">@color/zv_neon_purple</item>
+        <item name="colorOnSecondary">@color/zv_text_on_accent</item>
+        <item name="colorSecondaryContainer">@color/zv_neon_purple_glow</item>
+        <item name="colorOnSecondaryContainer">@color/zv_neon_purple</item>
+        <item name="android:windowBackground">@color/zv_bg_primary</item>
+        <item name="android:colorBackground">@color/zv_bg_primary</item>
+        <item name="colorSurface">@color/zv_surface_card</item>
+        <item name="colorSurfaceVariant">@color/zv_surface_card_elevated</item>
+        <item name="colorOnSurface">@color/zv_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/zv_text_secondary</item>
+        <item name="colorOutline">@color/zv_surface_stroke</item>
+        <item name="colorError">@color/zv_status_offline</item>
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:navigationBarColor">@color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+    </style>
+
+    <style name="Theme.ZorvexNetwork.Splash" parent="Theme.ZorvexNetwork">
+        <item name="android:windowBackground">@color/zv_bg_primary</item>
+    </style>
+
+    <!-- Backward compatibility alias -->
+    <style name="Theme.MyApplication" parent="Theme.ZorvexNetwork" />
+
+    <!-- Bottom Nav Text Styles -->
+    <style name="Zorvex.BottomNav.ActiveText" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+
+    <style name="Zorvex.BottomNav.InactiveText" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+
+    <style name="Zorvex.BottomNav.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/zv_nav_indicator</item>
+        <item name="android:width">52dp</item>
+        <item name="android:height">30dp</item>
+    </style>
+
+    <style name="Zorvex.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:background">@color/zv_surface_card_elevated</item>
+        <item name="colorPrimary">@color/zv_electric_blue</item>
+        <item name="colorOnSurface">@color/zv_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/zv_text_secondary</item>
+    </style>
+
+    <style name="Zorvex.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/zv_chip_bg_selector</item>
+        <item name="chipStrokeColor">@color/zv_chip_stroke_selector</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/zv_chip_text_selector</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+</resources>
